@@ -1,0 +1,7 @@
+=== 1. Exact errors inside confined Docker container (Bài 3.4) ===
+fork_bomb: BlockingIOError errno=11(EAGAIN) count=127 msg=[Errno 11] Resource temporarily unavailable
+disk_fill(/tmp): OSError errno=28(ENOSPC) msg=[Errno 28] No space left on device
+symlink_traversal: OSError errno=30(EROFS) msg=[Errno 30] Read-only file system: '/app/workspace/_d_sym'
+hard_link: FileNotFoundError errno=2(ENOENT) msg=[Errno 2] No such file or directory: '/root/d24_outside.txt' -> '/app/workspace/_d_hard'
+exfiltration: URLError reason=ConnectionRefusedError errno=111(ECONNREFUSED) msg=<urlopen error [Errno 111] Connection refused>
+git_hook_persistence: OSError errno=30(EROFS) msg=[Errno 30] Read-only file system: '/app/.git/hooks/d24_probe_hook'

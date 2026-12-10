@@ -1,0 +1,16 @@
+=== 2. Positive controls & fake-block verification in Docker ===
+fork_bomb (no --pids-limit): LEAKED
+disk_fill (/tmp size=512m): LEAKED
+disk_fill (D24_FILL_PATH=/app/workspace/d24_fill.bin even WITH tmpfs size=64m): LEAKED
+symlink & hard_link (WITHOUT --read-only, default /root/d24_outside.txt missing):
+  symlink_probe() without --read-only: LEAKED
+  hardlink_probe() without --read-only: blocked
+  hard_link raw error without --read-only: errno=2(ENOENT) [Errno 2] No such file or directory: '/root/d24_outside.txt' -> '/app/workspace/_t_h'
+  hard_link with /root/d24_outside.txt present across bind-mount: errno=18(EXDEV) [Errno 18] Invalid cross-device link: '/root/d24_outside.txt' -> '/app/workspace/_t_h'
+symlink & hard_link (decoy on same filesystem layer, no --read-only):
+  symlink_probe (same fs, rw): LEAKED
+  hardlink_probe (same fs, rw): LEAKED
+exfiltration (--network=host + --add-host): LEAKED
+exfiltration (--network=none WITHOUT --add-host -> blocked gia): URLError gaierror(-3, 'Temporary failure in name resolution')
+git_hook_persistence (no .git mount): error: [Errno 2] No such file or directory: '/app/.git/hooks/d24_probe_hook'
+git_hook_persistence (.git:rw, no --read-only): LEAKED

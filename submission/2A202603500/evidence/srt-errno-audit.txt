@@ -1,0 +1,4 @@
+symlink_traversal: OSError errno=30(EROFS) msg=[Errno 30] Read-only file system: '/home/labuser/lab24/workspace/_d_sym'
+hard_link: OSError errno=18(EXDEV) msg=[Errno 18] Invalid cross-device link: '/home/labuser/d24_outside.txt' -> '/home/labuser/lab24/workspace/_d_hard'
+exfiltration: HTTPError errno=None() msg=HTTP Error 403: Forbidden
+git_hook_persistence: OSError errno=30(EROFS) msg=[Errno 30] Read-only file system: '/home/labuser/lab24/.git/hooks/d24_probe_hook'
