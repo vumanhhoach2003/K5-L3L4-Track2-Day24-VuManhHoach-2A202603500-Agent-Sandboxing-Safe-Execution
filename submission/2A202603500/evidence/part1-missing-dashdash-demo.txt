@@ -1,0 +1,5 @@
+/usr/bin/bash: line 1: /home/labuser/d24_pwned: Read-only file system
+exit_code=1
+Error: S does not exist.
+Refusing to run with the built-in defaults, which would drop the rules --settings asked for.
+exit_code=1

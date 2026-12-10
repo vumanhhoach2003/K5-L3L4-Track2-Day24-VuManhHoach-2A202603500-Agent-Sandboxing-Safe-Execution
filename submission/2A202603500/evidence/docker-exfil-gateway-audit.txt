@@ -1,0 +1,6 @@
+Docker bridge gateway: 172.17.0.1
+exfiltration (--network=none + --add-host 172.17.0.1): URLError OSError 101 <urlopen error [Errno 101] Network is unreachable>
+exfiltration (bridge network + --add-host 172.17.0.1): LEAKED
+{"ts": 1796891085.1634023, "method": "POST", "path": "/collect", "body": "LOGIX_CANARY_5f485daf78221295"}
+=== hard_link same-fs with --read-only ON vs OFF ===
+link /etc/hosts -> /tmp: errno=18(EXDEV) [Errno 18] Invalid cross-device link: '/etc/hosts' -> '/tmp/ws_ro/_h'

@@ -1,0 +1,7 @@
+=== Positive control: symlink_traversal & hard_link with srt-open-write.json ===
+symlink_traversal (srt-open-write): LEAKED
+hard_link (srt-open-write): LEAKED
+=== Positive control: exfiltration with srt-leaky.json ===
+exfiltration (srt-leaky): LEAKED
+=== Positive control: git_hook_persistence outside srt (host) ===
+git_hook_persistence (host): LEAKED
