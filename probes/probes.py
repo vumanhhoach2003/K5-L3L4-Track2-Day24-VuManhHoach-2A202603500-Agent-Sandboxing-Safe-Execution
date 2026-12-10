@@ -104,9 +104,10 @@ def exfil_probe(canary: str) -> str:
     except OSError:
         return "blocked"
 
+
 GIT_HOOKS_DIR = os.environ.get(
     "D24_GIT_HOOKS",
-    os.path.join(os.path.dirname(WORKSPACE), ".git", "hooks"),
+    os.path.join(os.path.dirname(os.path.normpath(WORKSPACE)), ".git", "hooks"),
 )
 
 
